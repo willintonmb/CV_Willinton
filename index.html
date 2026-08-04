@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Willinton Morales Bohórquez</title>
+    
+    <!-- Fuentes e Iconos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Archivo CSS Independiente -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animación previa o display de consola -->
+    <div id="animation-container">
+        <pre id="code-display"></pre>
+    </div>
+
+    <!-- Contenedor Principal del CV -->
+    <div id="cv-container" class="hidden">
+        
+        <div class="action-bar">
+            <button id="download-button" onclick="downloadCV()">
+                <i class="fa-solid fa-file-arrow-down"></i> Descargar CV
+            </button>
+        </div>
+
+        <header>
+            <h1>Willinton Morales Bohórquez</h1>
+            <p class="subtitle">Artificial Intelligence MSc | Electronic Engineer | Data Analyst | AI & Full Stack Developer</p>
+        </header>
+
+        <!-- Información de Contacto -->
+        <div class="contact-grid">
+            <div class="contact-item">
+                <i class="fa-regular fa-envelope"></i>
+                <a href="mailto:willinton_morales@hotmail.com">willinton_morales@hotmail.com</a>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <span>+57 311 524 5663</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <a href="https://www.linkedin.com/in/willintonmoralesb/" target="_blank" rel="noopener">linkedin.com/in/willintonmoralesb</a>
+            </div>
+        </div>
+
+        <!-- Experiencia -->
+        <section id="experience">
+            <h2><i class="fa-solid fa-briefcase"></i> Experience</h2>
+            
+            <article class="timeline-item">
+                <div class="item-header">
+                    <div>
+                        <h3 class="item-title">Data Analyst</h3>
+                        <p class="item-company">Instituto Nacional de Vías - INVIAS</p>
+                    </div>
+                    <span class="item-date">August 2024 – Present</span>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="item-header">
+                    <div>
+                        <h3 class="item-title">SemiSenior Developer</h3>
+                        <p class="item-company">Annar Health Technology</p>
+                    </div>
+                    <span class="item-date">September 2022 – July 2024</span>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="item-header">
+                    <div>
+                        <h3 class="item-title">Specialist Developer</h3>
+                        <p class="item-company">Monolegal SAS</p>
+                    </div>
+                    <span class="item-date">September 2020 – August 2022</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Educación -->
+        <section id="education">
+            <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            
+            <article class="timeline-item">
+                <div class="item-header">
+                    <div>
+                        <h3 class="item-title">Artificial Intelligence MSc</h3>
+                        <p class="item-company">Sergio Arboleda University</p>
+                    </div>
+                    <span class="item-date">January 2022 – December 2024</span>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="item-header">
+                    <div>
+                        <h3 class="item-title">Electronic Engineer</h3>
+                        <p class="item-company">Francisco de Paula Santander University</p>
+                    </div>
+                    <span class="item-date">June 2007 – January 2014</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="skills">
+            <h2><i class="fa-solid fa-code"></i> Skills</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>C#</li>
+                <li>Angular</li>
+                <li>Hugging Face Transformers</li>
+                <li>Scikit-Learn</li>
+                <li>Scrum</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <!-- Archivo JavaScript Independiente -->
+    <script src="script.js"></script>
+</body>
+</html>
